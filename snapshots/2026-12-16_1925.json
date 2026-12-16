@@ -1,0 +1,810 @@
+{
+ "time": "2026-12-16T19:25:34+00:00",
+ "errors": {},
+ "opportunities": [
+  {
+   "coin": "WXT",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 0.0002126,
+   "bid": 0.009596,
+   "gross": 44.136406396989656,
+   "net": 44.023790612566025,
+   "vol_buy": 90490.7837109,
+   "vol_sell": 196309.270834,
+   "flags": [
+    "gap too big: different token or frozen market?",
+    "contract addresses differ between exchanges"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "NFLXON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 59.73,
+   "bid": 590.87,
+   "gross": 8.892348903398627,
+   "net": 8.867667394158612,
+   "vol_buy": 155662.819815,
+   "vol_sell": 155777.13,
+   "flags": [
+    "gap too big: different token or frozen market?"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "QI",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.0002442,
+   "bid": 0.001376,
+   "gross": 4.634725634725634,
+   "net": 4.626277770205806,
+   "vol_buy": 56172.4623432,
+   "vol_sell": 121773.713622,
+   "flags": [
+    "gap too big: different token or frozen market?",
+    "thin book on mexc"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "UP",
+   "buy_on": "kucoin",
+   "sell_on": "gate",
+   "ask": 0.03369,
+   "bid": 0.06296,
+   "gross": 0.8688037993469875,
+   "net": 0.863202988759534,
+   "vol_buy": 117498.965016,
+   "vol_sell": 628861.50627,
+   "flags": [
+    "gap too big: different token or frozen market?"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "ESPORTS",
+   "buy_on": "kucoin",
+   "sell_on": "mexc",
+   "ask": 0.00673,
+   "bid": 0.00943,
+   "gross": 0.401188707280832,
+   "net": 0.3990890239032887,
+   "vol_buy": 106701.713718,
+   "vol_sell": 54100.04748,
+   "flags": [
+    "gap too big: different token or frozen market?",
+    "thin book on mexc"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "BTW",
+   "buy_on": "mexc",
+   "sell_on": "gate",
+   "ask": 2.697566,
+   "bid": 3.4259,
+   "gross": 0.2699967303858366,
+   "net": 0.2668233252624339,
+   "vol_buy": 135612.740763,
+   "vol_sell": 1258069.97502,
+   "flags": [
+    "gap too big: different token or frozen market?"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "CC",
+   "buy_on": "mexc",
+   "sell_on": "bybit",
+   "ask": 0.05548,
+   "bid": 0.07026,
+   "gross": 0.2664023071377073,
+   "net": 0.26450365300406764,
+   "vol_buy": 74428.74338,
+   "vol_sell": 2508594.646766,
+   "flags": [
+    "gap too big: different token or frozen market?"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "DRIFT",
+   "buy_on": "bybit",
+   "sell_on": "mexc",
+   "ask": 0.00609,
+   "bid": 0.00751,
+   "gross": 0.2331691297208538,
+   "net": 0.23132122393206167,
+   "vol_buy": 120337.04854,
+   "vol_sell": 52632.25597,
+   "flags": [
+    "thin book on mexc",
+    "deposit/withdraw status unknown on bybit, mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "SIREN",
+   "buy_on": "mexc",
+   "sell_on": "kucoin",
+   "ask": 0.01972,
+   "bid": 0.02302,
+   "gross": 0.16734279918864092,
+   "net": 0.16559266005942241,
+   "vol_buy": 77123.52104,
+   "vol_sell": 147495.248002,
+   "flags": [
+    "deposits closed on kucoin"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "PNUT",
+   "buy_on": "okx",
+   "sell_on": "kucoin",
+   "ask": 0.01039,
+   "bid": 0.0114,
+   "gross": 0.09720885466794993,
+   "net": 0.09501662918409814,
+   "vol_buy": 1549397.7035154,
+   "vol_sell": 70000.206832,
+   "flags": [
+    "thin book on kucoin",
+    "deposits closed on kucoin"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "EVAA",
+   "buy_on": "mexc",
+   "sell_on": "gate",
+   "ask": 0.4557,
+   "bid": 0.4878,
+   "gross": 0.07044107965766955,
+   "net": 0.06776631434118374,
+   "vol_buy": 262578.5455,
+   "vol_sell": 4138592.05944,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "AI",
+   "buy_on": "binance",
+   "sell_on": "okx",
+   "ask": 0.0094,
+   "bid": 0.00997,
+   "gross": 0.06063829787234032,
+   "net": 0.058519140434033945,
+   "vol_buy": 173173.23848,
+   "vol_sell": 359840.098311,
+   "flags": [
+    "deposit/withdraw status unknown on binance, okx"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "IEFAON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 87.49,
+   "bid": 91.7,
+   "gross": 0.048119785118299285,
+   "net": 0.04550471579415172,
+   "vol_buy": 52469.6898992124,
+   "vol_sell": 150731.75,
+   "flags": [
+    "withdrawals closed on gate"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "AO",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 1.473,
+   "bid": 1.54,
+   "gross": 0.0454854039375423,
+   "net": 0.042876907420732246,
+   "vol_buy": 81750.10429,
+   "vol_sell": 59843.218,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "RITUAL",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 0.033957,
+   "bid": 0.03548,
+   "gross": 0.04485084076920809,
+   "net": 0.042243927493835765,
+   "vol_buy": 1298534.419918,
+   "vol_sell": 55470.93229,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "TEL",
+   "buy_on": "bybit",
+   "sell_on": "kucoin",
+   "ask": 0.001312,
+   "bid": 0.001361,
+   "gross": 0.03734756097560976,
+   "net": 0.035274938476158146,
+   "vol_buy": 97555.7215394,
+   "vol_sell": 129078.40525,
+   "flags": [
+    "deposits closed on kucoin"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "CFX",
+   "buy_on": "gate",
+   "sell_on": "kucoin",
+   "ask": 0.03209,
+   "bid": 0.03317,
+   "gross": 0.03365534434403239,
+   "net": 0.03056056786396044,
+   "vol_buy": 1719508.3060034,
+   "vol_sell": 376536.716586,
+   "flags": [
+    "withdrawals closed on gate"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "VERITY",
+   "buy_on": "kucoin",
+   "sell_on": "mexc",
+   "ask": 0.0131,
+   "bid": 0.0135,
+   "gross": 0.03053435114503822,
+   "net": 0.02899009387559004,
+   "vol_buy": 5435752.070346,
+   "vol_sell": 660036.7901,
+   "flags": [
+    "thin book on kucoin",
+    "thin book on mexc",
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "TRADE",
+   "buy_on": "kucoin",
+   "sell_on": "mexc",
+   "ask": 0.00573,
+   "bid": 0.00589,
+   "gross": 0.027923211169284645,
+   "net": 0.02638286669700296,
+   "vol_buy": 70769.2888,
+   "vol_sell": 54348.55671,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "CVXON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 192.93,
+   "bid": 198.51,
+   "gross": 0.028922407090654634,
+   "net": 0.0263552354162766,
+   "vol_buy": 76717.18974,
+   "vol_sell": 151071.16,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "MCDON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 281.88,
+   "bid": 288.31,
+   "gross": 0.02281112530154683,
+   "net": 0.020259201336223498,
+   "vol_buy": 76328.86859,
+   "vol_sell": 145707.69,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "ACNON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 217.8,
+   "bid": 222.71,
+   "gross": 0.022543617998163512,
+   "net": 0.019992361466232067,
+   "vol_buy": 104235.34544,
+   "vol_sell": 150314.04,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "MANTRA",
+   "buy_on": "bybit",
+   "sell_on": "mexc",
+   "ask": 0.001196,
+   "bid": 0.00122,
+   "gross": 0.02006688963210701,
+   "net": 0.018538317869421617,
+   "vol_buy": 105951.8005126,
+   "vol_sell": 54619.664225,
+   "flags": [
+    "thin book on mexc",
+    "deposit/withdraw status unknown on bybit, mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "FOLD",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 0.02217,
+   "bid": 0.02261,
+   "gross": 0.01984663960306743,
+   "net": 0.017302112059147445,
+   "vol_buy": 66740.09854,
+   "vol_sell": 53170.34021,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "GNOT",
+   "buy_on": "mexc",
+   "sell_on": "kucoin",
+   "ask": 0.04204,
+   "bid": 0.04267,
+   "gross": 0.014985727878211286,
+   "net": 0.01346401014526033,
+   "vol_buy": 221941.14231,
+   "vol_sell": 320147.62969,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "LUNC",
+   "buy_on": "binance",
+   "sell_on": "bybit",
+   "ask": 3.462e-05,
+   "bid": 3.514e-05,
+   "gross": 0.015020219526285405,
+   "net": 0.012992207099659758,
+   "vol_buy": 1228928.9175214,
+   "vol_sell": 138332.192718985,
+   "flags": [
+    "deposit/withdraw status unknown on binance, bybit"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "LUMIA",
+   "buy_on": "binance",
+   "sell_on": "gate",
+   "ask": 0.0332,
+   "bid": 0.03373,
+   "gross": 0.015963855421686768,
+   "net": 0.012919008702141355,
+   "vol_buy": 5377838.492315,
+   "vol_sell": 147793.61008,
+   "flags": [
+    "deposit/withdraw status unknown on binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "NETX",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 0.2169,
+   "bid": 0.2202,
+   "gross": 0.015214384508990264,
+   "net": 0.012681414487760279,
+   "vol_buy": 60778.67793,
+   "vol_sell": 57509.5478,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "RUNE",
+   "buy_on": "mexc",
+   "sell_on": "gate",
+   "ask": 0.4198,
+   "bid": 0.4259,
+   "gross": 0.014530728918532576,
+   "net": 0.011995669625882721,
+   "vol_buy": 217997.4327,
+   "vol_sell": 68534.805135,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "PROM",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 4.5076,
+   "bid": 4.567,
+   "gross": 0.013177744254148527,
+   "net": 0.011658737141323705,
+   "vol_buy": 55749.0167,
+   "vol_sell": 7188283.68105,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "CSCOON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 120.87,
+   "bid": 122.53,
+   "gross": 0.013733763547613131,
+   "net": 0.011204487690458453,
+   "vol_buy": 196112.0137,
+   "vol_sell": 151310.72,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "CTK",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.05715,
+   "bid": 0.0578,
+   "gross": 0.011373578302712017,
+   "net": 0.00985727608636644,
+   "vol_buy": 55805.77357,
+   "vol_sell": 103051.47444,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "JPMON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 292.0,
+   "bid": 295.54,
+   "gross": 0.01212328767123294,
+   "net": 0.009598029967462507,
+   "vol_buy": 164387.0632,
+   "vol_sell": 156984.28,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "LAZIO",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.2458,
+   "bid": 0.248,
+   "gross": 0.008950366151342593,
+   "net": 0.007437696936722915,
+   "vol_buy": 54547.3366,
+   "vol_sell": 445620.08504,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "GMT",
+   "buy_on": "bybit",
+   "sell_on": "okx",
+   "ask": 0.004144,
+   "bid": 0.004182,
+   "gross": 0.00916988416988418,
+   "net": 0.007153560724989294,
+   "vol_buy": 93517.29648235,
+   "vol_sell": 266076.8302315797,
+   "flags": [
+    "deposit/withdraw status unknown on bybit, okx"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "XVG",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.001586,
+   "bid": 0.001599,
+   "gross": 0.008196721311475308,
+   "net": 0.006685181999164458,
+   "vol_buy": 86130.701952,
+   "vol_sell": 328322.671877,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "AIOZ",
+   "buy_on": "kucoin",
+   "sell_on": "bybit",
+   "ask": 0.05267,
+   "bid": 0.05311,
+   "gross": 0.008353901651794171,
+   "net": 0.006339208541600749,
+   "vol_buy": 68590.53475228,
+   "vol_sell": 68679.6418295,
+   "flags": [
+    "deposit/withdraw status unknown on bybit"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "FOLKS",
+   "buy_on": "kucoin",
+   "sell_on": "mexc",
+   "ask": 2.1007,
+   "bid": 2.117,
+   "gross": 0.007759318322464015,
+   "net": 0.00624918947382902,
+   "vol_buy": 1029453.953332,
+   "vol_sell": 100028.5343,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "BLESS",
+   "buy_on": "kucoin",
+   "sell_on": "mexc",
+   "ask": 0.00901,
+   "bid": 0.009077,
+   "gross": 0.007436182019977755,
+   "net": 0.005926537391576447,
+   "vol_buy": 373802.083536,
+   "vol_sell": 152672.229182,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "SPYON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 698.53,
+   "bid": 704.26,
+   "gross": 0.008202940460681818,
+   "net": 0.005687464062326786,
+   "vol_buy": 341386.70758,
+   "vol_sell": 148426.12,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "TRB",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 11.23,
+   "bid": 11.31,
+   "gross": 0.007123775601068472,
+   "net": 0.005613844903016085,
+   "vol_buy": 52294.87,
+   "vol_sell": 619776.10999,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "WIN",
+   "buy_on": "okx",
+   "sell_on": "binance",
+   "ask": 6.035e-05,
+   "bid": 6.081e-05,
+   "gross": 0.007622203811101791,
+   "net": 0.005608972634656206,
+   "vol_buy": 125448.51014842,
+   "vol_sell": 278515.11038921,
+   "flags": [
+    "deposit/withdraw status unknown on okx, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "XTEN",
+   "buy_on": "mexc",
+   "sell_on": "gate",
+   "ask": 0.139,
+   "bid": 0.14004,
+   "gross": 0.0074820143884890555,
+   "net": 0.004964568075674469,
+   "vol_buy": 57345.5798,
+   "vol_sell": 288445.20715,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "IOTA",
+   "buy_on": "mexc",
+   "sell_on": "okx",
+   "ask": 0.02408,
+   "bid": 0.02423,
+   "gross": 0.006229235880398809,
+   "net": 0.004720646321357602,
+   "vol_buy": 57435.59772,
+   "vol_sell": 689202.6790149967,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, okx"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "TFUEL",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.005536,
+   "bid": 0.00557,
+   "gross": 0.006141618497109924,
+   "net": 0.004633160298463723,
+   "vol_buy": 56975.266625,
+   "vol_sell": 99455.46159,
+   "flags": [
+    "thin book on mexc",
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "APEPE",
+   "buy_on": "mexc",
+   "sell_on": "gate",
+   "ask": 1.6956e-06,
+   "bid": 1.7073e-06,
+   "gross": 0.006900212314224996,
+   "net": 0.004384219779706822,
+   "vol_buy": 60906.2781088725,
+   "vol_sell": 80265.331235632,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "ZETA",
+   "buy_on": "mexc",
+   "sell_on": "okx",
+   "ask": 0.02094,
+   "bid": 0.02106,
+   "gross": 0.005730659025787954,
+   "net": 0.004222816958282971,
+   "vol_buy": 64095.07418,
+   "vol_sell": 796886.32090536,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, okx"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "ASR",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.5499,
+   "bid": 0.553,
+   "gross": 0.005637388616112071,
+   "net": 0.004129686384303666,
+   "vol_buy": 53747.3271,
+   "vol_sell": 456504.1875,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, binance"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "ACE",
+   "buy_on": "mexc",
+   "sell_on": "binance",
+   "ask": 0.06574,
+   "bid": 0.0661,
+   "gross": 0.005476118040766753,
+   "net": 0.003968657593929059,
+   "vol_buy": 64020.99165,
+   "vol_sell": 322984.84728,
+   "flags": [
+    "contract addresses differ between exchanges"
+   ],
+   "verdict": "trap"
+  },
+  {
+   "coin": "BABAON",
+   "buy_on": "gate",
+   "sell_on": "mexc",
+   "ask": 83.37,
+   "bid": 83.88,
+   "gross": 0.006117308384310904,
+   "net": 0.003607035658800939,
+   "vol_buy": 145445.98767,
+   "vol_sell": 153185.65,
+   "flags": [
+    "deposit/withdraw status unknown on mexc"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "VTHO",
+   "buy_on": "mexc",
+   "sell_on": "bybit",
+   "ask": 0.0003562,
+   "bid": 0.000358,
+   "gross": 0.005053340819764163,
+   "net": 0.0035465142218336076,
+   "vol_buy": 112439.3408875,
+   "vol_sell": 723073.1999145,
+   "flags": [
+    "deposit/withdraw status unknown on mexc, bybit"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "MOVR",
+   "buy_on": "bybit",
+   "sell_on": "gate",
+   "ask": 0.1588,
+   "bid": 0.1598,
+   "gross": 0.006297229219143663,
+   "net": 0.00328135340729796,
+   "vol_buy": 338234.397375,
+   "vol_sell": 85654.79969,
+   "flags": [
+    "deposit/withdraw status unknown on bybit"
+   ],
+   "verdict": "check"
+  },
+  {
+   "coin": "FLOW",
+   "buy_on": "binance",
+   "sell_on": "mexc",
+   "ask": 0.01066,
+   "bid": 0.01071,
+   "gross": 0.004690431519700056,
+   "net": 0.0031849014025377986,
+   "vol_buy": 719414.7241243,
+   "vol_sell": 51843.32707,
+   "flags": [
+    "deposit/withdraw status unknown on binance, mexc"
+   ],
+   "verdict": "check"
+  }
+ ]
+}
